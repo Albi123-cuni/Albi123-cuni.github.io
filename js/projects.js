@@ -136,11 +136,11 @@ const PROJECTS = [
     title: 'Energy Ball',
     type: 'Roblox game',
     category: 'games',
-    year: 'First project',
+    year: '2026',
     image: 'assets/img/projects/energy-ball.svg',
     summary: 'Every player gets an energy ball that follows them and blocks attacks.',
     description:
-      'The game that got me into programming. Once the ball could move, it started attacking its own player, because nothing told it who it belonged to. I gave every ball an Owner reference and looked at team tags as another option. It was the first time I had to think about how parts of a program relate to each other, not just whether each line runs.',
+      'The first game I published. Once the ball could move, it started attacking its own player, because nothing told it who it belonged to. I gave every ball an Owner reference and looked at team tags as another option. It made me think about how the parts of a program relate to each other, not just whether each line runs.',
     highlights: [
       'Owner reference so each ball can tell its player from opponents',
       'Scripts organised so separate systems don\'t interfere with each other',
