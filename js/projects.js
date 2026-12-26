@@ -24,6 +24,28 @@ const PROJECTS = [
     ],
   },
   {
+    id: 'dig-every-planet',
+    color: '#2a2358',
+    title: 'Dig Every Planet!',
+    type: 'Roblox game',
+    category: 'games',
+    year: '2026',
+    image: 'assets/img/projects/dig-every-planet.jpg',
+    summary: 'My own mining game, which I ran like a small business with paid ads and player data.',
+    description:
+      'A mining game I made and published under my own studio name, Heavenly Eternal Studio. I ran it like a small business: I paid for ads, followed how people went from seeing the game to playing it, and used the numbers to improve it and give new players more reasons to stay.',
+    highlights: [
+      '309 players by late December 2026, 277 of them from paid ads',
+      'Tracked every step from seeing an ad to playing the game in the Creator Dashboard',
+      'People who came through a friend were the most likely to play (14 of 69)',
+      'Added new activities, daily rewards, playtime rewards and occasional reward events',
+    ],
+    stack: ['Roblox Studio', 'Luau', 'Paid ads', 'Analytics'],
+    links: [
+      { label: 'Play on Roblox', url: 'https://www.roblox.com/games/94462243479290/Dig-Every-Planet' },
+    ],
+  },
+  {
     id: 'inventory',
     color: '#232b3d',
     title: 'Inventory & Order Management',
@@ -55,7 +77,7 @@ const PROJECTS = [
     image: 'assets/img/projects/online-store.jpg',
     summary: 'A shop with search, cart, wishlist, checkout and user profiles.',
     description:
-      'Built for my school practice project. A single-page React shop with its own pages for the store, cart, wishlist, checkout and profile. Account pages sit behind a login and checkout goes through PayPal.',
+      'A team project with my classmates for our school practice. A single-page React shop with its own pages for the store, cart, wishlist, checkout and profile. Account pages sit behind a login and checkout goes through PayPal.',
     highlights: [
       'Navbar split into small reusable components (search, cart, wishlist, mobile menu)',
       'Login-protected routes with React Router',
